@@ -1,0 +1,12 @@
+#Crie um programa que leia o nome de uma cidade e diga se ela começa ou não com o nome "Santo"
+
+nome = input("Digite o nome de uma cidade: ")
+
+n = (nome.split())
+
+
+if n[0] == ("Santo","santo"):
+    print("O nome da cidade começa com Santo")
+
+else:
+    print("O nome da cidade não começa com Santo")

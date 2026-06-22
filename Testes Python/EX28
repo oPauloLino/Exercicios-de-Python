@@ -1,0 +1,21 @@
+#Escreva um programa que faça o computador pensar em um número entre 0 e 5 e peça para o usuário tentar descobrir qual foi o número 
+#escolhido pelo computador, o programa devera escrever na tela se o usuário venceu ou perder
+
+from random import choice
+from time import sleep
+
+numeros = [1,2,3,4,5]
+
+n = choice(numeros) #Pode ser substituido por um randint(1,5)
+
+digitado = int(input('Digite um número de 1 a 5: '))
+print('Sorteando....')
+sleep(2)
+
+print('O número sorteado foi {}' .format(n))
+
+if n == digitado:
+    print('Acertou mizeravi')
+
+else:
+    print('Errou')
